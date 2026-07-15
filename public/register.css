@@ -1,0 +1,41 @@
+.signupbox{
+    height: auto;
+    width: 500px;
+    background-color:transparent;
+    backdrop-filter: blur(15px);
+
+    border-radius: 10px;
+    box-shadow:10px 10px 10px rgb(164, 162, 162);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+body{
+    background-image: url("login.jpeg");
+    background-repeat: no-repeat;
+    background-size:cover
+   
+}
+.icon{
+    font-size: 30px;
+    color: white;
+}
+.icon i:hover{
+    cursor: pointer;
+    transform: scale(1.2,1.2);
+    
+}
+p{
+    color: white;
+}
+.text-center{
+    color: white;
+}
+.r1 a{
+    color: white;
+    text-decoration: none;
+}
+.r1 a:hover{
+    text-decoration: underline;
+}
